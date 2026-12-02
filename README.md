@@ -1,116 +1,114 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Moein Norouzi — terminal-style engineering profile" />
+  <img src="./assets/header.svg" width="100%" alt="Moein Norouzi — terminal workspace" />
 </div>
 
 <div align="center">
 
 ```bash
-moein@moein.nrz ~ $ whoami
-AI Engineer  |  Backend Developer  |  Software Engineering
+┌─ moein@moein.nrz ──────────────────────────────────────────────────────┐
+│  $ neofetch --profile                                                  │
+│  AI ENGINEER  •  BACKEND DEVELOPER  •  SOFTWARE ENGINEERING             │
+└───────────────────────────────────────────────────────────────────────┘
 ```
+
+[ GitHub ](https://github.com/moeinnrz)　·　[ LinkedIn ](https://www.linkedin.com/in/moein-norouzi-badelbu-nrz/)　·　[ Email ](mailto:moein.nrz.dev@gmail.com)
 
 </div>
 
 ---
 
-### `01. /about`
+### `01 :: whoami`
 
 ```yaml
-name:       Moein Norouzi
-alias:      moeinnrz
-role:       AI Engineer & Backend Developer
-location:   Building from ideas to working systems
-interests:
-  - Artificial Intelligence
-  - Deep Learning & Computer Vision
-  - NLP / LLM Applications
-  - Backend Engineering with Python
+┌─ USER PROFILE ──────────────────────────────────────────────┐
+│  name       : Moein Norouzi                                 │
+│  username   : moeinnrz                                      │
+│  role       : AI Engineer / Backend Developer               │
+│  mindset    : Build • Measure • Improve                     │
+│  interests  : AI Systems, Computer Vision, LLMs, Backend     │
+└─────────────────────────────────────────────────────────────┘
 ```
 
-I build software at the intersection of **AI and backend engineering** — from model-driven applications and retrieval workflows to APIs, data layers and practical systems.
+I work across **AI engineering and backend development**, building practical applications that connect models, data and reliable services. I’m particularly interested in turning experiments into usable software: from computer-vision pipelines and LLM workflows to APIs and data-driven systems.
 
-### `02. /system-focus`
+### `02 :: tree ./engineering-focus`
 
 ```text
-[ AI & INTELLIGENT SYSTEMS ]
-  ├─ Machine Learning / Deep Learning
-  ├─ Computer Vision & Image Processing
-  ├─ NLP / Large Language Models
-  ├─ RAG & Semantic Retrieval
-  └─ Agent Workflows
-
-[ BACKEND & SOFTWARE ]
-  ├─ Python / Django
-  ├─ REST API Design
-  ├─ PostgreSQL / SQL
-  ├─ Redis / Celery
-  └─ Docker / Linux
+engineering-focus/
+├── ai-systems/
+│   ├── machine-learning
+│   ├── deep-learning
+│   ├── computer-vision
+│   ├── nlp-and-llms
+│   ├── retrieval-augmented-generation
+│   └── agent-workflows
+│
+└── software-engineering/
+    ├── python
+    ├── django-and-rest-apis
+    ├── relational-data-modeling
+    ├── postgresql-and-sql
+    ├── redis-and-celery
+    └── docker-and-linux
 ```
 
-### `03. /stack`
+### `03 :: stack --list`
 
-| Domain | Tools & Technologies |
+```text
+ LANGUAGES       Python · C#
+ AI / ML         PyTorch · TensorFlow · Keras · Scikit-learn
+ VISION          OpenCV · Ultralytics · MediaPipe
+ LLM / RAG       LangGraph · Sentence Transformers · ChromaDB
+ BACKEND         Django · REST APIs
+ DATA            PostgreSQL · MySQL · Redis · SQLite
+ TOOLING         Git · GitHub · Docker · Linux
+```
+
+### `04 :: ls -lah ~/projects/featured`
+
+| Repository | What it does |
 |:--|:--|
-| Languages | Python · C# |
-| AI / ML | PyTorch · TensorFlow · Keras · Scikit-learn |
-| Computer Vision | OpenCV · Ultralytics · MediaPipe |
-| LLM / RAG | LangGraph · Sentence Transformers · ChromaDB |
-| Backend | Django · REST APIs |
-| Data | PostgreSQL · MySQL · Redis · SQLite |
-| Environment | Git · Docker · Linux |
+| [Medical RAG Assistant](https://github.com/moeinnrz/Medical-RAG-Assistant) | Answers questions from PDF documents using semantic retrieval and source references. |
+| [LangGraph Content Agent](https://github.com/moeinnrz/LangGraph-Content-Agent) | Runs a stateful LLM workflow for drafting, evaluating and revising content. |
+| [AI / LLM Voice Assistant](https://github.com/moeinnrz/AI-LLM-Voice-Assistant) | Combines voice interaction, LLM responses and speech output. |
+| [Real-Time Object Detection](https://github.com/moeinnrz/Object_Detection) | Performs YOLO-based object detection through a desktop interface. |
+| Industrial Fall Detection | Computer-vision-based fall-event detection for industrial environments. `IN DEVELOPMENT` |
 
-### `04. /projects --featured`
+### `05 :: cat research/recognition.log`
+
+```log
+[AWARD]  First Place — Research Week
+[PROJECT] Hand-Gesture-Based System Volume Control
+[DOMAIN]  Computer Vision / Hand Tracking
+[GOAL]    Touchless, low-cost system interaction
+```
+
+### `06 :: tail -f learning.log`
+
+```text
+[ACTIVE]  LLM Engineering and Retrieval Systems
+[ACTIVE]  Machine Learning / Deep Learning
+[ACTIVE]  Real-Time Computer Vision
+[ACTIVE]  Django Backend Architecture
+```
+
+### `07 :: ./connect --open`
 
 ```bash
-moein@moein.nrz ~/projects $ ls -1
+$ git remote -v
+origin  https://github.com/moeinnrz/moeinnrz.git (fetch)
+origin  https://github.com/moeinnrz/moeinnrz.git (push)
 ```
 
-| Project | Description |
-|:--|:--|
-| [Medical RAG Assistant](https://github.com/moeinnrz/Medical-RAG-Assistant) | PDF-grounded Q&A with semantic retrieval and source references. |
-| [LangGraph Content Agent](https://github.com/moeinnrz/LangGraph-Content-Agent) | Stateful content generation, evaluation and revision workflow. |
-| [AI / LLM Voice Assistant](https://github.com/moeinnrz/AI-LLM-Voice-Assistant) | Voice interface with LLM conversation and speech output. |
-| [Real-Time Object Detection](https://github.com/moeinnrz/Object_Detection) | YOLO-based detection through a desktop application. |
-| Industrial Fall Detection | Industrial safety project using computer vision and event validation. `[IN DEVELOPMENT]` |
-
-### `05. /research`
-
-```text
-[ RECOGNITION ]
-  First Place — Research Week
-
-[ PROJECT ]
-  Hand-Gesture-Based System Volume Control
-
-[ CORE ]
-  Real-time hand tracking and touchless interaction
-  using computer vision.
-```
-
-### `06. /currently-learning`
-
-```text
-> NLP / LLM Engineering
-> Machine Learning & Deep Learning
-> Computer Vision Systems
-> Django Backend Architecture
-```
-
-### `07. /connect`
-
-```bash
-moein@moein.nrz ~ $ contact --open
-```
-
-- GitHub: [github.com/moeinnrz](https://github.com/moeinnrz)
-- LinkedIn: [Moein Norouzi](https://www.linkedin.com/in/moein-norouzi-badelbu-nrz/)
-- Email: [moein.nrz.dev@gmail.com](mailto:moein.nrz.dev@gmail.com)
+- **GitHub:** [github.com/moeinnrz](https://github.com/moeinnrz)
+- **LinkedIn:** [Moein Norouzi](https://www.linkedin.com/in/moein-norouzi-badelbu-nrz/)
+- **Email:** [moein.nrz.dev@gmail.com](mailto:moein.nrz.dev@gmail.com)
 
 <div align="center">
 
-```text
-$ echo "Build. Learn. Improve. Repeat."
-Build. Learn. Improve. Repeat.
+```bash
+moein@moein.nrz:~$ echo "Build. Measure. Improve."
+Build. Measure. Improve.
 ```
 
 </div>
