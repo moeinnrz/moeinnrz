@@ -39,7 +39,13 @@ I work across **AI engineering and backend development**, building practical app
 
 ---
 
-### `04 :: ./projects --featured`
+<div align="center">
+  <img src="./assets/terminal-activity.svg" width="100%" alt="Terminal activity map connecting engineering domains, toolchains and projects" />
+</div>
+
+---
+
+### `05 :: ./projects --featured`
 
 <sub>SELECTED WORK  /  AI ENGINEERING  /  COMPUTER VISION  /  SOFTWARE DEVELOPMENT</sub>
 
@@ -104,7 +110,7 @@ I work across **AI engineering and backend development**, building practical app
 
 ---
 
-### `05 :: cat research/recognition.log`
+### `06 :: cat research/recognition.log`
 
 ```log
 [AWARD]    First Place — Research Week
@@ -113,7 +119,7 @@ I work across **AI engineering and backend development**, building practical app
 [GOAL]     Touchless, low-cost system interaction
 ```
 
-### `06 :: ./connect --open`
+### `07 :: ./connect --open`
 
 ```bash
 $ git remote -v
