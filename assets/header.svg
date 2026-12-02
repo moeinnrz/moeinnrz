@@ -1,28 +1,27 @@
-<svg width="1600" height="550" viewBox="0 0 1600 550" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+<title id="title">Moein Norouzi — AI and Software Engineer</title>
+<desc id="desc">Professional profile banner focused on artificial intelligence, backend engineering and software architecture.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="550" gradientUnits="userSpaceOnUse"><stop stop-color="#050B16"/><stop offset="1" stop-color="#0B1426"/></linearGradient>
-  <linearGradient id="title" x1="90" y1="220" x2="1120" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#F4F8FF"/><stop offset="1" stop-color="#00D4FF"/></linearGradient>
-  <linearGradient id="wave" x1="560" y1="110" x2="1570" y2="330" gradientUnits="userSpaceOnUse"><stop stop-color="#1677FF" stop-opacity="0"/><stop offset=".48" stop-color="#00D4FF"/><stop offset="1" stop-color="#397BFF"/></linearGradient>
-  <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" stroke="#23405F" stroke-opacity=".38" stroke-width="1"/></pattern>
-  <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="520" gradientUnits="userSpaceOnUse"><stop stop-color="#07111F"/><stop offset="1" stop-color="#101B2D"/></linearGradient>
+ <linearGradient id="headline" x1="90" y1="210" x2="1120" y2="210" gradientUnits="userSpaceOnUse"><stop stop-color="#F8FAFC"/><stop offset="1" stop-color="#67E8F9"/></linearGradient>
+ <linearGradient id="trace" x1="650" y1="70" x2="1530" y2="430" gradientUnits="userSpaceOnUse"><stop stop-color="#38BDF8" stop-opacity="0"/><stop offset=".45" stop-color="#38BDF8"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
+ <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#38506D" stroke-opacity=".28"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1600" height="550" rx="26" fill="url(#bg)"/>
-<rect width="1600" height="550" rx="26" fill="url(#grid)"/>
-<path d="M540 235C700 140 760 95 900 142C1040 189 1100 250 1230 170C1360 90 1430 80 1570 35" stroke="url(#wave)" stroke-width="3" opacity=".95"/>
-<path d="M540 260C700 165 760 120 900 167C1040 214 1100 275 1230 195C1360 115 1430 105 1570 60" stroke="url(#wave)" stroke-width="1.5" opacity=".55"/>
-<path d="M540 285C700 190 760 145 900 192C1040 239 1100 300 1230 220C1360 140 1430 130 1570 85" stroke="url(#wave)" stroke-width="1" opacity=".35"/>
-<g stroke="#00BFFF" stroke-opacity=".75" fill="#07182B">
- <path d="M1240 330L1340 260L1430 320L1515 235L1570 285M1340 260L1380 160L1515 235L1550 390L1430 320L1380 160M1430 320L1350 420L1460 470L1550 390" stroke-width="2"/>
- <circle cx="1240" cy="330" r="8"/><circle cx="1340" cy="260" r="10"/><circle cx="1430" cy="320" r="9"/><circle cx="1515" cy="235" r="11"/><circle cx="1570" cy="285" r="7"/><circle cx="1380" cy="160" r="7"/><circle cx="1550" cy="390" r="8"/><circle cx="1350" cy="420" r="7"/><circle cx="1460" cy="470" r="9"/>
+<rect width="1600" height="520" rx="26" fill="url(#bg)"/><rect width="1600" height="520" rx="26" fill="url(#grid)"/>
+<path d="M720 95C850 20 940 70 1030 125S1190 195 1290 112 1440 55 1570 24" stroke="url(#trace)" stroke-width="3" fill="none"/>
+<path d="M700 135C830 60 920 110 1010 165S1170 235 1270 152 1420 95 1550 64" stroke="url(#trace)" stroke-width="1.5" opacity=".55" fill="none"/>
+<g stroke="#38BDF8" stroke-opacity=".65" fill="#0B1B2D" stroke-width="2">
+ <path d="M1120 310L1220 230L1320 290L1430 190L1530 250M1220 230L1260 120L1430 190L1480 370L1320 290L1260 120M1320 290L1240 405L1380 450L1480 370"/>
+ <circle cx="1120" cy="310" r="8"/><circle cx="1220" cy="230" r="10"/><circle cx="1320" cy="290" r="9"/><circle cx="1430" cy="190" r="11"/><circle cx="1530" cy="250" r="8"/><circle cx="1260" cy="120" r="7"/><circle cx="1480" cy="370" r="8"/><circle cx="1240" cy="405" r="7"/><circle cx="1380" cy="450" r="9"/>
 </g>
-<g filter="url(#glow)" fill="#00C8FF"><circle cx="1340" cy="260" r="3"/><circle cx="1515" cy="235" r="4"/><circle cx="1430" cy="320" r="3"/></g>
-<path d="M90 128H185" stroke="#00C8FF" stroke-width="5" stroke-linecap="round"/>
-<text x="215" y="139" fill="#AAB8CC" font-family="Arial,Helvetica,sans-serif" font-size="25" letter-spacing="5">MOEIN NOROUZI / <tspan fill="#22C7FF">@MOEINNRZ</tspan></text>
-<text x="90" y="260" fill="url(#title)" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="700" letter-spacing="1">AI &amp; MACHINE LEARNING</text>
-<text x="94" y="325" fill="#62B8FF" font-family="Arial,Helvetica,sans-serif" font-size="32" letter-spacing="4">PYTHON · DEEP LEARNING · NLP · COMPUTER VISION</text>
-<path d="M90 375H1120" stroke="#1B8DCE" stroke-opacity=".45" stroke-width="2"/>
-<path d="M90 375H370" stroke="#00C8FF" stroke-width="3"/>
-<text x="94" y="435" fill="#A8B6C8" font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing="1.5">BUILDING PRACTICAL SOFTWARE · LEARNING BY BUILDING</text>
-<text x="94" y="470" fill="#A8B6C8" font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing="1.5">IMPROVING EVERY ITERATION</text>
-<text x="1510" y="510" text-anchor="end" fill="#52718F" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="3">AI / ML ENGINEERING</text>
+<g fill="#67E8F9" filter="url(#glow)"><circle cx="1220" cy="230" r="4"/><circle cx="1430" cy="190" r="4"/><circle cx="1320" cy="290" r="3"/></g>
+<path d="M92 112H180" stroke="#38BDF8" stroke-width="5" stroke-linecap="round"/>
+<text x="205" y="122" fill="#A8B8CC" font-family="Arial,Helvetica,sans-serif" font-size="24" letter-spacing="5">MOEIN NOROUZI / <tspan fill="#67E8F9">@MOEINNRZ</tspan></text>
+<text x="90" y="236" fill="url(#headline)" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="700" letter-spacing="1">AI &amp; SOFTWARE ENGINEER</text>
+<text x="94" y="300" fill="#7DD3FC" font-family="Arial,Helvetica,sans-serif" font-size="29" letter-spacing="3">INTELLIGENT SYSTEMS  ·  BACKEND ENGINEERING</text>
+<path d="M92 350H1000" stroke="#24445F" stroke-width="2"/><path d="M92 350H360" stroke="#38BDF8" stroke-width="3"/>
+<text x="94" y="410" fill="#B5C4D6" font-family="Arial,Helvetica,sans-serif" font-size="21" letter-spacing="1.2">PYTHON · MACHINE LEARNING · LLM · COMPUTER VISION</text>
+<text x="94" y="452" fill="#8EA3BA" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="1.4">DESIGNING PRACTICAL SOFTWARE FROM MODEL TO API</text>
+<text x="1500" y="490" text-anchor="end" fill="#58718E" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="3">AI × BACKEND × ARCHITECTURE</text>
 </svg>
