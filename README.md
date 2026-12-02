@@ -1,198 +1,197 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Moein Norouzi — AI & Machine Learning Developer" />
+  <img src="./assets/header.svg" width="100%" alt="Moein Norouzi — AI and Software Engineer" />
 </div>
 
-<br>
+<p align="center">
+  <a href="https://github.com/moeinnrz">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/moein-norouzi-badelbu-nrz/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:moein.nrz.dev@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  <strong>AI Engineering</strong> &nbsp;·&nbsp; <strong>Backend Development</strong> &nbsp;·&nbsp; <strong>Software Architecture</strong>
+</p>
+
+---
+
+## 01 / About
+
+I'm **Moein Norouzi**, a software developer focused on building practical applications across **Artificial Intelligence and Backend Engineering**.
+
+I enjoy working across the full path from an idea to a usable system: understanding the problem, choosing an appropriate architecture, implementing the software, integrating data and models, and improving the result through testing and iteration.
+
+My interests bring together two complementary areas:
+
+- **AI & intelligent systems:** Machine Learning, Deep Learning, Computer Vision, NLP, LLM applications, RAG and agent workflows.
+- **Backend & software engineering:** Python, Django, API development, relational databases, system integration and containerized development.
+
+> Build useful systems. Understand the fundamentals. Make engineering decisions deliberately.
+
+---
+
+## 02 / Engineering Focus
 
 <div align="center">
-  <a href="https://github.com/moeinnrz"><img src="https://img.shields.io/badge/GITHUB-0B0F14?style=flat-square&logo=github&logoColor=F0F6FC" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/moein-norouzi-badelbu-nrz/"><img src="https://img.shields.io/badge/LINKEDIN-0B0F14?style=flat-square&logo=linkedin&logoColor=58A6FF" alt="LinkedIn"></a>
-  <a href="mailto:moein.nrz.dev@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0B0F14?style=flat-square&logo=gmail&logoColor=58A6FF" alt="Email"></a>
-  <img src="https://komarev.com/ghpvc/?username=moeinnrz&style=flat-square&color=58A6FF&label=PROFILE+VIEWS" alt="Profile views">
+  <img src="./assets/engineering-focus.svg" width="100%" alt="AI and backend engineering focus map" />
 </div>
 
-<p align="center"><sub>Python · Machine Learning · Deep Learning · NLP · Computer Vision · Backend</sub></p>
+### AI & Intelligent Systems
+
+- Machine Learning and Deep Learning
+- Computer Vision and image processing
+- Natural Language Processing
+- LLM-powered applications and Retrieval-Augmented Generation
+- Agent workflows and model integration
+
+### Backend & Software Engineering
+
+- Python application and backend development
+- Django and REST API development
+- Relational data modeling and SQL
+- PostgreSQL and MySQL
+- Docker, automation and service integration
 
 ---
 
-## `01 / about`
+## 03 / Technology Stack
 
-<table>
-<tr>
-<td width="66%" valign="top">
+**Languages**  
+Python · C#
 
-### Building software. Exploring intelligent systems.
+**AI / Machine Learning**  
+PyTorch · TensorFlow · Keras · Scikit-learn · Ultralytics · OpenCV · MediaPipe
 
-I'm **Moein Norouzi**, a developer working across **Python, C# and AI-focused projects**.
+**LLM & AI Applications**  
+LangGraph · Sentence Transformers · ChromaDB · Groq API · NLP · RAG
 
-My path has moved from application development and automation toward **Machine Learning, Deep Learning, Computer Vision and NLP**. I like learning by building: taking an idea, turning it into a working system, testing it and improving it through iteration.
+**Backend & Data**  
+Django · REST APIs · PostgreSQL · MySQL · Redis · SQLite
 
-**Current direction**
+**Engineering Tools**  
+Git · GitHub · Docker · Linux · VS Code
 
-`Python` → `Machine Learning` → `Deep Learning` → `NLP` → `Generative AI`
-
-</td>
-<td width="34%" valign="top">
-
-### `focus`
-
-**Artificial Intelligence**  
-Machine Learning  
-Deep Learning  
-Computer Vision  
-NLP
-
-**Engineering**  
-Python  
-C#  
-Django / Backend  
-Automation
-
-</td>
-</tr>
-</table>
-
-> **Build useful things. Understand the fundamentals. Improve every iteration.**
+*Technologies are grouped by area of use; this is not a proficiency ranking.*
 
 ---
 
-## `02 / capabilities`
+## 04 / Currently Building & Exploring
 
-| AI / ML | Software Engineering |
+| Area | Focus |
 |:--|:--|
-| Machine Learning | Python development |
-| Deep Learning | C# / desktop applications |
-| Neural Networks | Programming fundamentals |
-| Computer Vision | Django / backend |
-| Natural Language Processing | Automation |
-| Generative AI — learning path | Git & GitHub workflows |
+| AI Applications | RAG pipelines, LLM integration and agent workflows |
+| Computer Vision | Real-time detection and industrial safety use cases |
+| Backend Engineering | Django APIs, data modeling and service architecture |
+| Engineering Practice | Docker, testing, maintainability and deployment workflows |
+
+I prefer learning through implementation: each topic should lead to a working experiment, a documented result or an improvement to an existing project.
 
 ---
 
-## `03 / tech stack`
+## 05 / Featured Projects
 
-<div align="center">
-
-<pre>
-╭──────────────────────────────────────────────────────────────────────────────────────────────╮
-│  ● ● ●          moein@moein.nrz: ~/tech-stack — zsh                                         │
-╰──────────────────────────────────────────────────────────────────────────────────────────────╯
-$ ./skills --verbose
-
-initializing proficiency matrix... <b>OK</b>
-
-┌─ Languages ────────────────────────────────────────────────────────────────────────────────┐
-│  Python           ██████████████████░░   90%                                      │
-│  C#               █████████████░░░░░░░   65%                                      │
-└───────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─ AI / Data ────────────────────────────────────────────────────────────────────────────────┐
-│  PyTorch          ████████████████░░░░   82%                                      │
-│  TensorFlow       ████████████████░░░░   80%                                      │
-│  OpenCV           ██████████████████░░   90%                                      │
-│  Scikit-learn     ████████████████░░░░   78%                                      │
-└───────────────────────────────────────────────────────────────────────────────────────────┘
-
-┌─ Backend / Tools ─────────────────────────────────────────────────────────────────────────┐
-│  Django           ████████████████░░░░   82%                                      │
-│  Docker           ███████████░░░░░░░░░   55%                                      │
-│  Git              █████████████████░░░   85%                                      │
-│  GitHub           ██████████████████░░   92%                                      │
-│  VS Code          ██████████████████░░   92%                                      │
-└───────────────────────────────────────────────────────────────────────────────────────────┘
-
-root@moein.nrz:~$ echo "AI • BUILD • LEARN"
-READY
-</pre>
-
-</div>
-
-> Progress bars are a personal portfolio visualization of current working familiarity, not standardized benchmarks.
-
----
-
-## `04 / currently learning`
-
-<div align="center">
-  <img src="./assets/currently-learning.svg" width="900" alt="Live currently learning status" />
-</div>
-
-<p align="center"><sub>Animated learning status — cycles automatically without requiring a page refresh.</sub></p>
-
----
-
-## `05 / selected work`
+### AI & LLM Applications
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### `01` · Object Detection
+#### Medical RAG Assistant
 
-Real-time computer vision using **YOLOv8, OpenCV and PyQt5**.
+A document-grounded question-answering application that retrieves relevant PDF passages and uses an LLM to generate context-based answers with source-page references.
 
-`Python` `YOLOv8` `OpenCV` `PyQt5`
+**Stack:** Python · Sentence Transformers · ChromaDB · Groq
 
-<a href="https://github.com/moeinnrz/Object_Detection">VIEW REPOSITORY →</a>
-
-</td>
-<td width="50%" valign="top">
-
-### `02` · Smart Parking Detection
-
-Computer-vision system for detecting **parking occupancy**.
-
-`Python` `OpenCV` `Computer Vision`
-
-<a href="https://github.com/moeinnrz/Smart_Parking_Detection-">VIEW REPOSITORY →</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### `03` · Hand Volume Control
-
-Gesture-based desktop interaction using **hand tracking**.
-
-`Python` `Computer Vision` `Automation`
-
-<a href="https://github.com/moeinnrz/Hand_Volume_Control">VIEW REPOSITORY →</a>
+[View repository →](https://github.com/moeinnrz/Medical-RAG-Assistant)
 
 </td>
 <td width="50%" valign="top">
 
-### `04` · File Locker
+#### LangGraph Content Agent
 
-C# desktop utility focused on **file protection**.
+A stateful content workflow that generates a draft, evaluates it with an LLM, and conditionally revises the result until it meets a configurable quality threshold.
 
-`C#` `Windows Forms` `Desktop`
+**Stack:** Python · LangGraph · Groq · StateGraph
 
-<a href="https://github.com/moeinnrz/File_Locker">VIEW REPOSITORY →</a>
+[View repository →](https://github.com/moeinnrz/LangGraph-Content-Agent)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### `05` · Windows Calculator
+#### AI / LLM Voice Assistant
 
-A Windows Forms desktop application built with C#.
+A command-line voice assistant with LLM-powered conversation history and text-to-speech output.
 
-`C#` `Windows Forms`
+**Stack:** Python · Groq · Edge TTS · Pygame
 
-<a href="https://github.com/moeinnrz/Calculator_Windows_Csharp">VIEW REPOSITORY →</a>
+[View repository →](https://github.com/moeinnrz/AI-LLM-Voice-Assistant)
 
 </td>
 <td width="50%" valign="top">
 
-### `06` · DHCPBreaker
+#### Industrial Fall Detection
 
-Networking / security learning project implemented in Python.
+An ongoing computer-vision direction focused on detecting and validating fall events in industrial environments.
 
-`Python` `Networking` `Security`
+**Focus:** YOLO · Pose Estimation · Event Logic · Alerting
 
-<a href="https://github.com/moeinnrz/DHCP_Starvation_Attack_DHCBreaker">VIEW REPOSITORY →</a>
+*In development; a public project link will be added when the repository is ready.*
+
+</td>
+</tr>
+</table>
+
+### Computer Vision & Applications
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### Real-Time Object Detection
+
+A desktop application that runs YOLO-based object detection on a live camera feed and displays detections through a PyQt interface.
+
+**Stack:** Python · YOLOv8 · OpenCV · PyQt5
+
+[View repository →](https://github.com/moeinnrz/Object_Detection)
+
+</td>
+<td width="50%" valign="top">
+
+#### Hand Gesture Volume Control
+
+A touchless desktop utility that maps hand landmarks and finger distance to system-volume control.
+
+**Stack:** Python · OpenCV · MediaPipe · pycaw
+
+[View repository →](https://github.com/moeinnrz/Hand_Volume_Control)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### Smart Parking Detection
+
+A computer-vision application that identifies occupied and available parking spaces from camera or video input.
+
+**Stack:** Python · OpenCV · NumPy
+
+[View repository →](https://github.com/moeinnrz/Smart_Parking_Detection-)
+
+</td>
+<td width="50%" valign="top">
+
+#### C# Windows Calculator
+
+A Windows Forms calculator application demonstrating desktop application development with C#.
+
+**Stack:** C# · Windows Forms
+
+[View repository →](https://github.com/moeinnrz/Calculator_Windows_Csharp)
 
 </td>
 </tr>
@@ -200,77 +199,75 @@ Networking / security learning project implemented in Python.
 
 ---
 
+## 06 / Engineering Approach
 
-## `07 / contribution activity`
+I aim to treat AI features as parts of complete software systems, not isolated demos.
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=moeinnrz&theme=github-compact&hide_border=true&area=true&custom_title=Moein%20Norouzi%20—%20Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
-</div>
-
----
-
-
-## `08 / learning roadmap`
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### NOW
-
-`Python`  
-`Machine Learning`  
-`Deep Learning`  
-`Computer Vision`  
-`NLP`
-
-</td>
-<td width="33%" valign="top">
-
-### NEXT
-
-`Transformers`  
-`LLM fundamentals`  
-`Model evaluation`  
-`Experiment tracking`
-
-</td>
-<td width="33%" valign="top">
-
-### LATER
-
-`MLOps`  
-`Generative AI`  
-`Production ML`  
-`AI systems`
-
-</td>
-</tr>
-</table>
+- **Problem first:** define the use case and expected behavior before choosing a tool.
+- **Clear architecture:** separate application logic, data access and external services.
+- **Responsible data handling:** keep credentials out of source code and configure services through environment variables.
+- **Validation:** test important paths and evaluate model behavior against relevant metrics.
+- **Maintainability:** document setup, configuration, limitations and known issues.
+- **Iteration:** improve reliability and usability based on observed results.
 
 ---
 
-## `09 / principles`
+## 07 / Research & Recognition
+
+**Hand-Gesture-Based System Volume Control**
+
+A practical project exploring touchless computer interaction through hand tracking and computer vision. The project received **First Place at Research Week**.
+
+The work reflects my interest in turning AI and image-processing techniques into accessible, low-cost applications.
+
+---
+
+## 08 / Technical Notes
+
+I use technical notes and project documentation to explain implementation decisions, experiments and lessons learned.
+
+Topics I plan to document include:
+
+- Building and evaluating a document-based RAG pipeline
+- Designing conditional agent workflows with LangGraph
+- Integrating LLM services into Python applications
+- Real-time computer vision: accuracy, latency and practical constraints
+- Designing maintainable Django APIs and relational data models
+
+*This section will grow as technical articles and write-ups are published.*
+
+---
+
+## 09 / Learning Roadmap
+
+| Current focus | Next areas | Long-term direction |
+|:--|:--|:--|
+| Python & Django | Advanced API design | Scalable backend systems |
+| Machine Learning | Model evaluation | Applied ML engineering |
+| Computer Vision | Detection optimization | Production computer vision |
+| LLM applications | Retrieval and agents | Reliable AI applications |
+| SQL & data modeling | Redis and async processing | Distributed system fundamentals |
+
+---
+
+## 10 / Principles
 
 ```text
-01  Learn deeply.
-02  Build consistently.
-03  Prefer practical systems over demos.
-04  Measure → iterate → improve.
+01  Understand the problem before selecting the technology.
+02  Build practical systems, not just isolated demos.
+03  Keep code, data and responsibilities well-structured.
+04  Measure behavior; do not rely on assumptions.
+05  Document, test and improve continuously.
 ```
 
 ---
 
-## `10 / connect`
-
-<div align="center">
-  <img src="./assets/connect.svg" width="100%" alt="Terminal-style connect panel" />
-</div>
+## 11 / Connect
 
 <p align="center">
-  <a href="https://github.com/moeinnrz"><img src="https://img.shields.io/badge/GitHub-@moeinnrz-39d353?style=for-the-badge&logo=github&logoColor=c9d1d9&labelColor=161b22&color=0d1117" alt="Open GitHub profile" /></a>
-  <a href="https://www.linkedin.com/in/moein-norouzi-badelbu-nrz/"><img src="https://img.shields.io/badge/LinkedIn-Moein%20Norouzi-58a6ff?style=for-the-badge&logo=linkedin&logoColor=c9d1d9&labelColor=161b22&color=0d1117" alt="Open LinkedIn profile" /></a>
-  <a href="mailto:moein.nrz.dev@gmail.com"><img src="https://img.shields.io/badge/Email-moein.nrz.dev%40gmail.com-c9d1d9?style=for-the-badge&logo=gmail&logoColor=c9d1d9&labelColor=161b22&color=0d1117" alt="Send email" /></a>
+  <a href="https://github.com/moeinnrz"><img src="https://img.shields.io/badge/GitHub-moeinnrz-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/moein-norouzi-badelbu-nrz/"><img src="https://img.shields.io/badge/LinkedIn-Moein%20Norouzi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:moein.nrz.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<p align="center"><sub>Designed as a living developer portfolio · @moeinnrz</sub></p>
+<p align="center"><sub>AI × Backend × Software Engineering · Designed and maintained by Moein Norouzi</sub></p>
