@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">AI and Backend Engineering Focus</title>
+<desc id="desc">Two connected engineering tracks: AI systems and backend engineering, joined by software architecture.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="430" gradientUnits="userSpaceOnUse"><stop stop-color="#07111F"/><stop offset="1" stop-color="#101B2D"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38BDF8"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#818CF8"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#38506D" stroke-opacity=".22"/></pattern>
+</defs>
+<rect width="1200" height="430" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="430" rx="22" fill="url(#grid)"/>
+<text x="54" y="58" fill="#94A3B8" font-family="Arial,Helvetica,sans-serif" font-size="16" letter-spacing="4">ENGINEERING FOCUS / 2026</text>
+<rect x="54" y="91" width="500" height="258" rx="18" fill="#0C1B2D" stroke="#1D5574"/>
+<rect x="646" y="91" width="500" height="258" rx="18" fill="#0C1B2D" stroke="#344A83"/>
+<circle cx="92" cy="135" r="9" fill="#22D3EE"/>
+<text x="116" y="142" fill="#E2F7FF" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700">AI / INTELLIGENT SYSTEMS</text>
+<text x="88" y="198" fill="#B7C7D9" font-family="Arial,Helvetica,sans-serif" font-size="19">Machine Learning · Deep Learning</text>
+<text x="88" y="234" fill="#B7C7D9" font-family="Arial,Helvetica,sans-serif" font-size="19">Computer Vision · NLP · LLM</text>
+<text x="88" y="270" fill="#B7C7D9" font-family="Arial,Helvetica,sans-serif" font-size="19">RAG · Agent Workflows · Evaluation</text>
+<path d="M88 306H518" stroke="#1C607C" stroke-width="2"/>
+<text x="88" y="331" fill="#67E8F9" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="2">MODELS → CONTEXT → INTELLIGENCE</text>
+<circle cx="684" cy="135" r="9" fill="#818CF8"/>
+<text x="708" y="142" fill="#E5E9FF" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700">BACKEND / SOFTWARE</text>
+<text x="680" y="198" fill="#B7C7D9" font-family="Arial,Helvetica,sans-serif" font-size="19">Python · Django · REST APIs</text>
+<text x="680" y="234" fill="#B7C7D9" font-family="Arial,Helvetica,sans-serif" font-size="19">PostgreSQL · MySQL · Redis</text>
+<text x="680" y="270" fill="#B7C7D9" font-family="Arial,Helvetica,sans-serif" font-size="19">Docker · Celery · System Design</text>
+<path d="M680 306H1110" stroke="#3B4D83" stroke-width="2"/>
+<text x="680" y="331" fill="#A5B4FC" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="2">APIs → DATA → RELIABLE SYSTEMS</text>
+<path d="M554 220H646" stroke="url(#cyan)" stroke-width="3" stroke-linecap="round"/>
+<circle cx="600" cy="220" r="29" fill="#0A1B2D" stroke="#38BDF8" stroke-width="2"/>
+<path d="M588 220H612M600 208V232" stroke="#BAE6FD" stroke-width="2.5" stroke-linecap="round"/>
+<text x="600" y="393" text-anchor="middle" fill="#94A3B8" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="3">SOFTWARE ARCHITECTURE · PRACTICAL ENGINEERING</text>
+</svg>
