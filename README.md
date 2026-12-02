@@ -218,19 +218,8 @@ Networking / security learning project implemented in Python.
 
 ---
 
-## `08 / contribution snake`
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moeinnrz/moeinnrz/gh-pages/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/moeinnrz/moeinnrz/gh-pages/github-contribution-grid-snake-light.svg" />
-    <img src="https://raw.githubusercontent.com/moeinnrz/moeinnrz/gh-pages/github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="100%" />
-  </picture>
-</div>
-
----
-
-## `09 / learning roadmap`
+## `08 / learning roadmap`
 
 <table>
 <tr>
@@ -270,7 +259,7 @@ Networking / security learning project implemented in Python.
 
 ---
 
-## `10 / principles`
+## `09 / principles`
 
 ```text
 01  Learn deeply.
@@ -281,7 +270,7 @@ Networking / security learning project implemented in Python.
 
 ---
 
-## `11 / connect`
+## `10 / connect`
 
 <div align="center">
   <img src="./assets/connect.svg" width="100%" alt="Terminal-style connect panel" />
