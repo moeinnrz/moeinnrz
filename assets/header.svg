@@ -1,18 +1,28 @@
-<svg width="1200" height="330" viewBox="0 0 1200 330" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1200" height="330" rx="18" fill="#0B0F14"/>
-  <g opacity="0.32" stroke="#303844">
-    <path d="M0 55H1200M0 110H1200M0 165H1200M0 220H1200M0 275H1200"/>
-    <path d="M80 0V330M160 0V330M240 0V330M320 0V330M400 0V330M480 0V330M560 0V330M640 0V330M720 0V330M800 0V330M880 0V330M960 0V330M1040 0V330M1120 0V330"/>
-  </g>
-  <g opacity="0.9">
-    <path d="M70 252C150 240 190 265 255 230C320 195 350 216 415 178C480 140 525 190 590 146C655 102 705 126 770 94C835 62 880 86 945 55C1010 25 1060 53 1130 25" stroke="#58A6FF" stroke-width="3"/>
-    <path d="M70 252C150 240 190 265 255 230C320 195 350 216 415 178C480 140 525 190 590 146C655 102 705 126 770 94C835 62 880 86 945 55C1010 25 1060 53 1130 25" stroke="#58A6FF" stroke-width="12" opacity="0.08"/>
-  </g>
-  <circle cx="1070" cy="235" r="54" stroke="#58A6FF" opacity="0.22"/>
-  <circle cx="1070" cy="235" r="32" stroke="#58A6FF" opacity="0.38"/>
-  <circle cx="1070" cy="235" r="7" fill="#58A6FF"/>
-  <text x="70" y="100" fill="#8B949E" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="4">MOEIN NOROUZI / @MOEINNRZ</text>
-  <text x="70" y="165" fill="#F0F6FC" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">AI &amp; MACHINE LEARNING</text>
-  <text x="70" y="202" fill="#58A6FF" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="2">PYTHON · DEEP LEARNING · NLP · COMPUTER VISION</text>
-  <text x="70" y="286" fill="#8B949E" font-family="Arial, Helvetica, sans-serif" font-size="14">BUILDING PRACTICAL SOFTWARE • LEARNING BY BUILDING • IMPROVING EVERY ITERATION</text>
+<svg width="1600" height="550" viewBox="0 0 1600 550" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="550" gradientUnits="userSpaceOnUse"><stop stop-color="#050B16"/><stop offset="1" stop-color="#0B1426"/></linearGradient>
+  <linearGradient id="title" x1="90" y1="220" x2="1120" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#F4F8FF"/><stop offset="1" stop-color="#00D4FF"/></linearGradient>
+  <linearGradient id="wave" x1="560" y1="110" x2="1570" y2="330" gradientUnits="userSpaceOnUse"><stop stop-color="#1677FF" stop-opacity="0"/><stop offset=".48" stop-color="#00D4FF"/><stop offset="1" stop-color="#397BFF"/></linearGradient>
+  <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse"><path d="M72 0H0V72" stroke="#23405F" stroke-opacity=".38" stroke-width="1"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="550" rx="26" fill="url(#bg)"/>
+<rect width="1600" height="550" rx="26" fill="url(#grid)"/>
+<path d="M540 235C700 140 760 95 900 142C1040 189 1100 250 1230 170C1360 90 1430 80 1570 35" stroke="url(#wave)" stroke-width="3" opacity=".95"/>
+<path d="M540 260C700 165 760 120 900 167C1040 214 1100 275 1230 195C1360 115 1430 105 1570 60" stroke="url(#wave)" stroke-width="1.5" opacity=".55"/>
+<path d="M540 285C700 190 760 145 900 192C1040 239 1100 300 1230 220C1360 140 1430 130 1570 85" stroke="url(#wave)" stroke-width="1" opacity=".35"/>
+<g stroke="#00BFFF" stroke-opacity=".75" fill="#07182B">
+ <path d="M1240 330L1340 260L1430 320L1515 235L1570 285M1340 260L1380 160L1515 235L1550 390L1430 320L1380 160M1430 320L1350 420L1460 470L1550 390" stroke-width="2"/>
+ <circle cx="1240" cy="330" r="8"/><circle cx="1340" cy="260" r="10"/><circle cx="1430" cy="320" r="9"/><circle cx="1515" cy="235" r="11"/><circle cx="1570" cy="285" r="7"/><circle cx="1380" cy="160" r="7"/><circle cx="1550" cy="390" r="8"/><circle cx="1350" cy="420" r="7"/><circle cx="1460" cy="470" r="9"/>
+</g>
+<g filter="url(#glow)" fill="#00C8FF"><circle cx="1340" cy="260" r="3"/><circle cx="1515" cy="235" r="4"/><circle cx="1430" cy="320" r="3"/></g>
+<path d="M90 128H185" stroke="#00C8FF" stroke-width="5" stroke-linecap="round"/>
+<text x="215" y="139" fill="#AAB8CC" font-family="Arial,Helvetica,sans-serif" font-size="25" letter-spacing="5">MOEIN NOROUZI / <tspan fill="#22C7FF">@MOEINNRZ</tspan></text>
+<text x="90" y="260" fill="url(#title)" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="700" letter-spacing="1">AI &amp; MACHINE LEARNING</text>
+<text x="94" y="325" fill="#62B8FF" font-family="Arial,Helvetica,sans-serif" font-size="32" letter-spacing="4">PYTHON · DEEP LEARNING · NLP · COMPUTER VISION</text>
+<path d="M90 375H1120" stroke="#1B8DCE" stroke-opacity=".45" stroke-width="2"/>
+<path d="M90 375H370" stroke="#00C8FF" stroke-width="3"/>
+<text x="94" y="435" fill="#A8B6C8" font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing="1.5">BUILDING PRACTICAL SOFTWARE · LEARNING BY BUILDING</text>
+<text x="94" y="470" fill="#A8B6C8" font-family="Arial,Helvetica,sans-serif" font-size="22" letter-spacing="1.5">IMPROVING EVERY ITERATION</text>
+<text x="1510" y="510" text-anchor="end" fill="#52718F" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="3">AI / ML ENGINEERING</text>
 </svg>
