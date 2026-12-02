@@ -1,27 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
-<title id="title">Moein Norouzi — AI and Software Engineer</title>
-<desc id="desc">Professional profile banner focused on artificial intelligence, backend engineering and software architecture.</desc>
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="520" gradientUnits="userSpaceOnUse"><stop stop-color="#07111F"/><stop offset="1" stop-color="#101B2D"/></linearGradient>
- <linearGradient id="headline" x1="90" y1="210" x2="1120" y2="210" gradientUnits="userSpaceOnUse"><stop stop-color="#F8FAFC"/><stop offset="1" stop-color="#67E8F9"/></linearGradient>
- <linearGradient id="trace" x1="650" y1="70" x2="1530" y2="430" gradientUnits="userSpaceOnUse"><stop stop-color="#38BDF8" stop-opacity="0"/><stop offset=".45" stop-color="#38BDF8"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
- <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#38506D" stroke-opacity=".28"/></pattern>
- <filter id="glow"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
-<rect width="1600" height="520" rx="26" fill="url(#bg)"/><rect width="1600" height="520" rx="26" fill="url(#grid)"/>
-<path d="M720 95C850 20 940 70 1030 125S1190 195 1290 112 1440 55 1570 24" stroke="url(#trace)" stroke-width="3" fill="none"/>
-<path d="M700 135C830 60 920 110 1010 165S1170 235 1270 152 1420 95 1550 64" stroke="url(#trace)" stroke-width="1.5" opacity=".55" fill="none"/>
-<g stroke="#38BDF8" stroke-opacity=".65" fill="#0B1B2D" stroke-width="2">
- <path d="M1120 310L1220 230L1320 290L1430 190L1530 250M1220 230L1260 120L1430 190L1480 370L1320 290L1260 120M1320 290L1240 405L1380 450L1480 370"/>
- <circle cx="1120" cy="310" r="8"/><circle cx="1220" cy="230" r="10"/><circle cx="1320" cy="290" r="9"/><circle cx="1430" cy="190" r="11"/><circle cx="1530" cy="250" r="8"/><circle cx="1260" cy="120" r="7"/><circle cx="1480" cy="370" r="8"/><circle cx="1240" cy="405" r="7"/><circle cx="1380" cy="450" r="9"/>
-</g>
-<g fill="#67E8F9" filter="url(#glow)"><circle cx="1220" cy="230" r="4"/><circle cx="1430" cy="190" r="4"/><circle cx="1320" cy="290" r="3"/></g>
-<path d="M92 112H180" stroke="#38BDF8" stroke-width="5" stroke-linecap="round"/>
-<text x="205" y="122" fill="#A8B8CC" font-family="Arial,Helvetica,sans-serif" font-size="24" letter-spacing="5">MOEIN NOROUZI / <tspan fill="#67E8F9">@MOEINNRZ</tspan></text>
-<text x="90" y="236" fill="url(#headline)" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="700" letter-spacing="1">AI &amp; SOFTWARE ENGINEER</text>
-<text x="94" y="300" fill="#7DD3FC" font-family="Arial,Helvetica,sans-serif" font-size="29" letter-spacing="3">INTELLIGENT SYSTEMS  ·  BACKEND ENGINEERING</text>
-<path d="M92 350H1000" stroke="#24445F" stroke-width="2"/><path d="M92 350H360" stroke="#38BDF8" stroke-width="3"/>
-<text x="94" y="410" fill="#B5C4D6" font-family="Arial,Helvetica,sans-serif" font-size="21" letter-spacing="1.2">PYTHON · MACHINE LEARNING · LLM · COMPUTER VISION</text>
-<text x="94" y="452" fill="#8EA3BA" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="1.4">DESIGNING PRACTICAL SOFTWARE FROM MODEL TO API</text>
-<text x="1500" y="490" text-anchor="end" fill="#58718E" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="3">AI × BACKEND × ARCHITECTURE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="360" viewBox="0 0 1400 360" role="img" aria-labelledby="title desc">
+  <title id="title">Moein Norouzi — AI Engineer and Backend Developer</title>
+  <desc id="desc">Minimal dark profile banner with a concise engineering identity.</desc>
+  <rect width="1400" height="360" rx="18" fill="#0B1220"/>
+  <rect x="72" y="72" width="4" height="216" rx="2" fill="#67D5C2"/>
+  <text x="112" y="112" fill="#A6B3C5" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="4">MOEIN NOROUZI</text>
+  <text x="108" y="194" fill="#F3F6FA" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-1">Building intelligent</text>
+  <text x="108" y="258" fill="#F3F6FA" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-1">software<tspan fill="#67D5C2">.</tspan></text>
+  <text x="112" y="310" fill="#91A0B4" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2">AI ENGINEER  ·  BACKEND DEVELOPER</text>
+  <circle cx="1270" cy="92" r="5" fill="#67D5C2"/>
+  <circle cx="1294" cy="92" r="5" fill="#34445B"/>
+  <circle cx="1318" cy="92" r="5" fill="#34445B"/>
+  <path d="M1110 270H1328" stroke="#26364B" stroke-width="1"/>
+  <path d="M1110 270H1190" stroke="#67D5C2" stroke-width="2"/>
 </svg>
