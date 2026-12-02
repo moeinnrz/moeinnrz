@@ -31,37 +31,11 @@
 
 I work across **AI engineering and backend development**, building practical applications that connect models, data and reliable services. I’m particularly interested in turning experiments into usable software: from computer-vision pipelines and LLM workflows to APIs and data-driven systems.
 
-### `02 :: tree ./engineering-focus`
+---
 
-```text
-engineering-focus/
-├── ai-systems/
-│   ├── machine-learning
-│   ├── deep-learning
-│   ├── computer-vision
-│   ├── nlp-and-llms
-│   ├── retrieval-augmented-generation
-│   └── agent-workflows
-└── software-engineering/
-    ├── python
-    ├── django-and-rest-apis
-    ├── relational-data-modeling
-    ├── postgresql-and-sql
-    ├── redis-and-celery
-    └── docker-and-linux
-```
-
-### `03 :: stack --list`
-
-```text
- LANGUAGES     Python · C#
- AI / ML       PyTorch · TensorFlow · Keras · Scikit-learn
- VISION        OpenCV · Ultralytics · MediaPipe
- LLM / RAG     LangGraph · Sentence Transformers · ChromaDB
- BACKEND       Django · REST APIs
- DATA          PostgreSQL · MySQL · Redis · SQLite
- TOOLING       Git · GitHub · Docker · Linux
-```
+<div align="center">
+  <img src="./assets/engineering-stack.svg" width="100%" alt="Engineering focus and technology stack terminal dashboard" />
+</div>
 
 ---
 
