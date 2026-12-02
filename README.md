@@ -200,15 +200,6 @@ Networking / security learning project implemented in Python.
 
 ---
 
-## `06 / github analytics`
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/moeinnrz/moeinnrz/gh-pages/github-dashboard.svg" width="100%" alt="Live GitHub analytics dashboard" />
-</div>
-
-<p align="center"><sub>Contribution totals, streaks, monthly activity, repository count, stars and language distribution are generated from GitHub data by GitHub Actions.</sub></p>
-
----
 
 ## `07 / contribution activity`
 
