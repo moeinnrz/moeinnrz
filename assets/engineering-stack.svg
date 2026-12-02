@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" role="img" aria-labelledby="t d">
+<title id="t">Engineering Focus and Technology Stack</title>
+<desc id="d">A terminal-inspired engineering dashboard showing AI systems, software engineering focus areas and grouped technology stack.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0D1522"/><stop offset="1" stop-color="#090E17"/></linearGradient>
+ <linearGradient id="panel" x2="0" y2="1"><stop stop-color="#151F2D"/><stop offset="1" stop-color="#101823"/></linearGradient>
+ <linearGradient id="cyan" x2="1"><stop stop-color="#5EEAD4"/><stop offset="1" stop-color="#7DD3FC"/></linearGradient>
+ <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity=".22"/></filter>
+</defs>
+<rect width="1440" height="760" rx="24" fill="url(#bg)"/>
+<g font-family="monospace">
+ <text x="54" y="58" fill="#5EEAD4" font-size="16">moein@engineering</text><text x="253" y="58" fill="#8B9AAF" font-size="16">:~$ ./engineering-profile --verbose</text>
+ <text x="1386" y="58" text-anchor="end" fill="#65758A" font-size="13">SESSION 02 / 03</text>
+ <path d="M54 82H1386" stroke="#29384A"/>
+ <!-- focus panel -->
+ <rect x="48" y="112" width="650" height="590" rx="16" fill="url(#panel)" stroke="#2B3B50" filter="url(#shadow)"/>
+ <text x="80" y="156" fill="#E5EDF6" font-size="21" font-weight="bold">02 :: engineering-focus</text>
+ <text x="80" y="184" fill="#71849B" font-size="13">CORE DOMAINS / WHAT I BUILD</text>
+ <rect x="78" y="212" width="590" height="212" rx="12" fill="#101B29" stroke="#2B4053"/>
+ <rect x="78" y="212" width="4" height="212" rx="2" fill="#5EEAD4"/>
+ <text x="104" y="250" fill="#5EEAD4" font-size="16">01</text><text x="144" y="250" fill="#E6EEF7" font-size="18" font-weight="bold">AI SYSTEMS</text>
+ <text x="638" y="250" text-anchor="end" fill="#60758D" font-size="12">/ intelligence layer</text>
+ <g fill="#B8C7D8" font-size="14">
+  <rect x="104" y="276" width="250" height="38" rx="7" fill="#17283A"/><text x="120" y="300">Machine Learning</text>
+  <rect x="368" y="276" width="270" height="38" rx="7" fill="#17283A"/><text x="384" y="300">Deep Learning</text>
+  <rect x="104" y="326" width="250" height="38" rx="7" fill="#17283A"/><text x="120" y="350">Computer Vision</text>
+  <rect x="368" y="326" width="270" height="38" rx="7" fill="#17283A"/><text x="384" y="350">NLP &amp; LLMs</text>
+  <rect x="104" y="376" width="250" height="30" rx="6" fill="#123039"/><text x="120" y="396" fill="#80E7D7" font-size="12">RAG / RETRIEVAL</text>
+  <rect x="368" y="376" width="270" height="30" rx="6" fill="#123039"/><text x="384" y="396" fill="#80E7D7" font-size="12">AGENT WORKFLOWS</text>
+ </g>
+ <rect x="78" y="446" width="590" height="226" rx="12" fill="#101B29" stroke="#2B4053"/>
+ <rect x="78" y="446" width="4" height="226" rx="2" fill="#7DD3FC"/>
+ <text x="104" y="484" fill="#7DD3FC" font-size="16">02</text><text x="144" y="484" fill="#E6EEF7" font-size="18" font-weight="bold">SOFTWARE ENGINEERING</text>
+ <text x="638" y="484" text-anchor="end" fill="#60758D" font-size="12">/ application layer</text>
+ <g fill="#B8C7D8" font-size="14">
+  <rect x="104" y="510" width="250" height="38" rx="7" fill="#17283A"/><text x="120" y="534">Python</text>
+  <rect x="368" y="510" width="270" height="38" rx="7" fill="#17283A"/><text x="384" y="534">Django &amp; REST APIs</text>
+  <rect x="104" y="560" width="250" height="38" rx="7" fill="#17283A"/><text x="120" y="584">Relational Data Modeling</text>
+  <rect x="368" y="560" width="270" height="38" rx="7" fill="#17283A"/><text x="384" y="584">PostgreSQL &amp; SQL</text>
+  <rect x="104" y="610" width="250" height="38" rx="7" fill="#17283A"/><text x="120" y="634">Redis &amp; Celery</text>
+  <rect x="368" y="610" width="270" height="38" rx="7" fill="#17283A"/><text x="384" y="634">Docker &amp; Linux</text>
+ </g>
+ <!-- stack panel -->
+ <rect x="722" y="112" width="670" height="590" rx="16" fill="url(#panel)" stroke="#2B3B50" filter="url(#shadow)"/>
+ <text x="754" y="156" fill="#E5EDF6" font-size="21" font-weight="bold">03 :: technology-stack</text>
+ <text x="754" y="184" fill="#71849B" font-size="13">TOOLS &amp; TECHNOLOGIES / CURRENT TOOLBOX</text>
+ <g>
+  <rect x="752" y="212" width="610" height="74" rx="10" fill="#101B29" stroke="#293B50"/>
+  <text x="776" y="240" fill="#5EEAD4" font-size="13">LANGUAGES</text><text x="776" y="263" fill="#E1EAF4" font-size="17">Python</text><text x="1334" y="259" text-anchor="end" fill="#657B93" font-size="12">01</text>
+  <rect x="752" y="300" width="610" height="92" rx="10" fill="#101B29" stroke="#293B50"/>
+  <text x="776" y="328" fill="#7DD3FC" font-size="13">AI / MACHINE LEARNING</text>
+  <g font-size="13" fill="#D1DCE8"><rect x="776" y="344" width="100" height="30" rx="6" fill="#1B2B3C"/><text x="792" y="364">PyTorch</text><rect x="886" y="344" width="122" height="30" rx="6" fill="#1B2B3C"/><text x="902" y="364">TensorFlow</text><rect x="1018" y="344" width="78" height="30" rx="6" fill="#1B2B3C"/><text x="1034" y="364">Keras</text><rect x="1106" y="344" width="190" height="30" rx="6" fill="#1B2B3C"/><text x="1122" y="364">Scikit-learn</text></g>
+  <rect x="752" y="406" width="610" height="82" rx="10" fill="#101B29" stroke="#293B50"/>
+  <text x="776" y="434" fill="#F6C66A" font-size="13">COMPUTER VISION</text>
+  <g font-size="13" fill="#D1DCE8"><rect x="776" y="450" width="100" height="26" rx="6" fill="#302A20"/><text x="792" y="468">OpenCV</text><rect x="886" y="450" width="132" height="26" rx="6" fill="#302A20"/><text x="902" y="468">Ultralytics</text><rect x="1028" y="450" width="120" height="26" rx="6" fill="#302A20"/><text x="1044" y="468">MediaPipe</text></g>
+  <rect x="752" y="502" width="610" height="82" rx="10" fill="#101B29" stroke="#293B50"/>
+  <text x="776" y="530" fill="#C4A5FF" font-size="13">LLM / RETRIEVAL</text>
+  <g font-size="13" fill="#D1DCE8"><rect x="776" y="546" width="112" height="26" rx="6" fill="#29233A"/><text x="792" y="564">LangGraph</text><rect x="898" y="546" width="208" height="26" rx="6" fill="#29233A"/><text x="914" y="564">Sentence Transformers</text><rect x="1116" y="546" width="126" height="26" rx="6" fill="#29233A"/><text x="1132" y="564">ChromaDB</text></g>
+  <rect x="752" y="598" width="296" height="74" rx="10" fill="#101B29" stroke="#293B50"/>
+  <text x="776" y="626" fill="#7DD3FC" font-size="13">BACKEND &amp; DATA</text><text x="776" y="650" fill="#D1DCE8" font-size="13">Django · REST · PostgreSQL</text>
+  <rect x="1066" y="598" width="296" height="74" rx="10" fill="#101B29" stroke="#293B50"/>
+  <text x="1090" y="626" fill="#80D6A4" font-size="13">INFRASTRUCTURE</text><text x="1090" y="650" fill="#D1DCE8" font-size="13">Git · Docker · Linux</text>
+ </g>
+ <text x="54" y="735" fill="#53657B" font-size="12">moein@engineering:~$</text><text x="1386" y="735" text-anchor="end" fill="#53657B" font-size="12">BUILD / MEASURE / IMPROVE</text>
+</g></svg>
