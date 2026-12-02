@@ -1,53 +1,116 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Moein Norouzi — AI Engineer and Backend Developer" />
+  <img src="./assets/header.svg" width="100%" alt="Moein Norouzi — terminal-style engineering profile" />
 </div>
 
-<p align="center">
-  <a href="https://github.com/moeinnrz">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/moein-norouzi-badelbu-nrz/">LinkedIn</a> ·
-  <a href="mailto:moein.nrz.dev@gmail.com">Email</a>
-</p>
+<div align="center">
+
+```bash
+moein@moein.nrz ~ $ whoami
+AI Engineer  |  Backend Developer  |  Software Engineering
+```
+
+</div>
 
 ---
 
-## About
+### `01. /about`
 
-I'm **Moein Norouzi**, a software engineer focused on **AI engineering and backend development**.
+```yaml
+name:       Moein Norouzi
+alias:      moeinnrz
+role:       AI Engineer & Backend Developer
+location:   Building from ideas to working systems
+interests:
+  - Artificial Intelligence
+  - Deep Learning & Computer Vision
+  - NLP / LLM Applications
+  - Backend Engineering with Python
+```
 
-I build practical software that connects intelligent models, data and reliable application services. My main interests are computer vision, LLM-powered applications, retrieval systems and Python-based backend engineering.
+I build software at the intersection of **AI and backend engineering** — from model-driven applications and retrieval workflows to APIs, data layers and practical systems.
 
-## Focus
+### `02. /system-focus`
 
-- **AI Engineering** — Machine Learning, Deep Learning, Computer Vision, NLP, LLMs, RAG and agent workflows.
-- **Backend Engineering** — Python, Django, REST APIs, PostgreSQL, data modeling and service integration.
+```text
+[ AI & INTELLIGENT SYSTEMS ]
+  ├─ Machine Learning / Deep Learning
+  ├─ Computer Vision & Image Processing
+  ├─ NLP / Large Language Models
+  ├─ RAG & Semantic Retrieval
+  └─ Agent Workflows
 
-## Selected Work
+[ BACKEND & SOFTWARE ]
+  ├─ Python / Django
+  ├─ REST API Design
+  ├─ PostgreSQL / SQL
+  ├─ Redis / Celery
+  └─ Docker / Linux
+```
 
-- **[Medical RAG Assistant](https://github.com/moeinnrz/Medical-RAG-Assistant)** — Document-grounded question answering over PDF sources, with retrieval and page references.
-- **[LangGraph Content Agent](https://github.com/moeinnrz/LangGraph-Content-Agent)** — A stateful LLM workflow for drafting, evaluating and revising content.
-- **[AI / LLM Voice Assistant](https://github.com/moeinnrz/AI-LLM-Voice-Assistant)** — A Python voice assistant with LLM-powered conversation and speech output.
-- **[Real-Time Object Detection](https://github.com/moeinnrz/Object_Detection)** — YOLO-based object detection with a desktop interface.
-- **Industrial Fall Detection** — An ongoing computer-vision project focused on fall-event detection in industrial environments. *In development.*
+### `03. /stack`
 
-## Technologies
+| Domain | Tools & Technologies |
+|:--|:--|
+| Languages | Python · C# |
+| AI / ML | PyTorch · TensorFlow · Keras · Scikit-learn |
+| Computer Vision | OpenCV · Ultralytics · MediaPipe |
+| LLM / RAG | LangGraph · Sentence Transformers · ChromaDB |
+| Backend | Django · REST APIs |
+| Data | PostgreSQL · MySQL · Redis · SQLite |
+| Environment | Git · Docker · Linux |
 
-**Languages:** Python · C#
+### `04. /projects --featured`
 
-**AI:** PyTorch · TensorFlow · Keras · Scikit-learn · Ultralytics · OpenCV · MediaPipe
+```bash
+moein@moein.nrz ~/projects $ ls -1
+```
 
-**LLM Applications:** LangGraph · Sentence Transformers · ChromaDB · RAG
+| Project | Description |
+|:--|:--|
+| [Medical RAG Assistant](https://github.com/moeinnrz/Medical-RAG-Assistant) | PDF-grounded Q&A with semantic retrieval and source references. |
+| [LangGraph Content Agent](https://github.com/moeinnrz/LangGraph-Content-Agent) | Stateful content generation, evaluation and revision workflow. |
+| [AI / LLM Voice Assistant](https://github.com/moeinnrz/AI-LLM-Voice-Assistant) | Voice interface with LLM conversation and speech output. |
+| [Real-Time Object Detection](https://github.com/moeinnrz/Object_Detection) | YOLO-based detection through a desktop application. |
+| Industrial Fall Detection | Industrial safety project using computer vision and event validation. `[IN DEVELOPMENT]` |
 
-**Backend & Data:** Django · REST APIs · PostgreSQL · MySQL · Redis · SQLite
+### `05. /research`
 
-**Tools:** Git · Docker · Linux
+```text
+[ RECOGNITION ]
+  First Place — Research Week
 
-## Recognition
+[ PROJECT ]
+  Hand-Gesture-Based System Volume Control
 
-Received **First Place at Research Week** for a hand-gesture-based system volume control project using computer vision.
+[ CORE ]
+  Real-time hand tracking and touchless interaction
+  using computer vision.
+```
 
-## Contact
+### `06. /currently-learning`
 
-- [LinkedIn](https://www.linkedin.com/in/moein-norouzi-badelbu-nrz/)
-- [Email](mailto:moein.nrz.dev@gmail.com)
+```text
+> NLP / LLM Engineering
+> Machine Learning & Deep Learning
+> Computer Vision Systems
+> Django Backend Architecture
+```
 
-<p align="center"><sub>Building intelligent software.</sub></p>
+### `07. /connect`
+
+```bash
+moein@moein.nrz ~ $ contact --open
+```
+
+- GitHub: [github.com/moeinnrz](https://github.com/moeinnrz)
+- LinkedIn: [Moein Norouzi](https://www.linkedin.com/in/moein-norouzi-badelbu-nrz/)
+- Email: [moein.nrz.dev@gmail.com](mailto:moein.nrz.dev@gmail.com)
+
+<div align="center">
+
+```text
+$ echo "Build. Learn. Improve. Repeat."
+Build. Learn. Improve. Repeat.
+```
+
+</div>
