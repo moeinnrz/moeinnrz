@@ -1,11 +1,11 @@
 {
   "username": "moeinnrz",
-  "generated_at": "2026-12-31T14:31:17+00:00",
+  "generated_at": "2027-01-01T14:57:41+00:00",
   "range": {
     "from": "2025-12-28",
-    "to": "2026-12-31"
+    "to": "2027-01-01"
   },
-  "total": 240,
+  "total": 241,
   "days": [
     {
       "date": "2025-12-28",
@@ -1849,18 +1849,23 @@
     },
     {
       "date": "2026-12-31",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2027-01-01",
       "count": 0,
       "level": 0
     }
   ],
   "stats": {
-    "current_streak": 16,
+    "current_streak": 17,
     "longest_streak": 73,
     "best_day": {
       "date": "2026-12-02",
       "count": 48
     },
-    "active_days": 102,
+    "active_days": 103,
     "daily_average": 0.65,
     "monthly": {
       "2025-12": 0,
@@ -1875,7 +1880,8 @@
       "2026-09": 102,
       "2026-10": 31,
       "2026-11": 31,
-      "2026-12": 75
+      "2026-12": 76,
+      "2027-01": 0
     }
   }
 }
